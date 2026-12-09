@@ -1,0 +1,156 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    width: 100%;
+    height: 12vh;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    padding: 0 5%;
+    align-items: center;
+    box-shadow: 1px 3px 10px rgb(184, 178, 178);
+    position: sticky;
+    top: 0px;
+    z-index: 99;
+    background-color: white;
+}
+.header-main-logo{
+ display: flex;
+ align-items: center;
+ font-size: 1.4rem;
+}
+.header-react-icons-first{
+    color: white;
+    font-size: 40px;
+    padding: 3px 7px;
+    background:linear-gradient(to left,#9633E6,#D6287F);
+    border-radius: 8px;
+    
+}
+.same-color{
+    background:linear-gradient(to left,#9633E6,#D6287F);
+    background-clip: text;
+    color: transparent;
+}
+.header-menu li{
+    cursor: pointer;
+}
+.header-menu{
+   
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    justify-content: center;
+    list-style: none;
+ 
+}
+
+.header-multiple-icons{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1.2rem;
+}
+.header-multiple-icons{
+    width: 100%;
+    height: 100%;
+}
+.first-new-box{
+    width: 27px;
+    height: 27px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+.first-second-box{
+     width: 32px;
+    height: 33px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    position: relative;
+     font-size: 17px;
+}
+.pointer{
+    cursor: pointer;
+}
+
+.notification-box{
+    width: 13px;
+    height: 13px;
+    border: 1px solid;
+    position: absolute;
+    top: 0px;
+    right: 0;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #D6287F;
+    color: white;
+    border: none;
+    font-size: 13px;
+}
+.notification-box-second{
+     width: 13px;
+    height: 13px;
+    border: 1px solid;
+    position: absolute;
+    top: 0px;
+    right: 0;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #9633E6;
+    color: white;
+    border: none;
+     font-size: 13px;
+}
+
+.ham-menu{
+    display: none;
+}
+
+@media screen and (max-width:767px){
+    .menu-web{
+        display: none;
+    }
+    .header-multiple-icons{
+        display: none;
+
+    }
+    .navbar{
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+    }
+   .ham-menu{
+    display: inline-block;
+    text-align: end;
+
+   }
+   .menu-mobile ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   }
+   .menu-mobile{
+    position: absolute;
+    top: 12vh;
+    left: 0;
+    width: 100%;
+    background-color: antiquewhite;
+    & li:first-child{
+        margin-top: 1.2rem;
+    }
+    & li:last-child{
+        margin-bottom: 1.2rem;
+    }
+   }
+
+}
